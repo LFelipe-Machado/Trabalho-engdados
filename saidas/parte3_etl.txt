@@ -1,0 +1,24 @@
+0. Limpar staging e DW
+1. Extrair PostgreSQL
+  stg.univ_departamento <- Postgres              6 linha(s)    0.0s
+  stg.univ_professor <- Postgres                16 linha(s)    0.0s
+  stg.univ_disciplina <- Postgres               19 linha(s)    0.0s
+  stg.univ_turma <- Postgres                    29 linha(s)    0.0s
+2. Extrair MongoDB
+  stg.univ_departamento <- Mongo                 6 linha(s)    0.0s
+  stg.univ_professor <- Mongo                   16 linha(s)    0.0s
+  stg.univ_disciplina <- Mongo                  19 linha(s)    0.0s
+  stg.univ_turma <- Mongo                       29 linha(s)    0.0s
+3. Extrair CSVs
+  stg.ufs_unidade <- CSV                       232 linha(s)    0.0s
+  stg.ufs_componente <- CSV                  20125 linha(s)    0.2s
+  stg.ufs_docente <- CSV                      1810 linha(s)    0.0s
+  stg.ufs_turma <- CSV                       81253 linha(s)    1.1s
+4. Carregar dimensões
+  dw.dim_departamento                          233 linha(s)    0.0s
+  dw.dim_disciplina                          13002 linha(s)    0.2s
+  dw.dim_professor                            3248 linha(s)    0.3s
+  dw.dim_semestre                               29 linha(s)    0.1s
+5. Carregar fato
+  dw.fato_turma <- Fato - turmas UNIV           29 linha(s)    0.0s
+  dw.fato_turma <- Fato - turmas UFS         92472 linha(s)    3.6s

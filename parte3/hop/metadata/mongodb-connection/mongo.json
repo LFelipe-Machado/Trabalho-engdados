@@ -1,0 +1,20 @@
+{
+  "name": "mongo",
+  "hostname": "${MONGO_HOST}",
+  "port": "${MONGO_PORT}",
+  "dbName": "${MONGO_DB}",
+  "authenticationDatabaseName": "admin",
+  "authenticationUser": "${MONGO_USER}",
+  "authenticationPassword": "${MONGO_PASSWORD}",
+  "authenticationMechanism": "SCRAM_SHA_1",
+  "usingKerberos": false,
+  "connectTimeoutMs": "",
+  "socketTimeoutMs": "",
+  "readPreference": "PRIMARY",
+  "usingAllReplicaSetMembers": false,
+  "readPrefTagSets": "",
+  "usingSslSocketFactory": false,
+  "writeConcern": "",
+  "replicationTimeoutMs": "",
+  "journaled": true
+}

@@ -22,7 +22,7 @@
       },
       {
         "name": "PG_PASSWORD",
-        "value": "EngDados2026",
+        "value": "SUA_SENHA",
         "description": "Senha do etl_hop"
       },
       {
@@ -62,7 +62,7 @@
       },
       {
         "name": "MONGO_PASSWORD",
-        "value": "professor",
+        "value": "SUA_SENHA",
         "description": "Senha do MongoDB"
       },
       {

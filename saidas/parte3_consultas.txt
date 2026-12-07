@@ -1,29 +1,100 @@
       tabela      | count 
 ------------------+-------
- dim_departamento |     1
- dim_disciplina   |     1
- dim_professor    |     1
- dim_semestre     |     0
- fato_turma       |     0
+ dim_departamento |   234
+ dim_disciplina   | 13003
+ dim_professor    |  3249
+ dim_semestre     |    29
+ fato_turma       | 92501
 (5 rows)
 
  fonte | linhas | turmas 
 -------+--------+--------
-(0 rows)
+ UFS   |  92472 |  72546
+ UNIV  |     29 |     28
+(2 rows)
 
- turma | codigo | disciplina | professor | ano | periodo | num_matriculados | media_notas | num_aprovados | num_reprovados 
--------+--------+------------+-----------+-----+---------+------------------+-------------+---------------+----------------
-(0 rows)
+ turma |  codigo  |              disciplina              |   professor   | ano  | periodo | num_matriculados | media_notas | num_aprovados | num_reprovados 
+-------+----------+--------------------------------------+---------------+------+---------+------------------+-------------+---------------+----------------
+ 1     | COMP0212 | ESTRUTURA DE DADOS I                 | Prof A        | 2017 |       2 |                0 |             |               |               
+ 2     | COMP0213 | ESTRUTURA DE DADOS II                | Prof A        | 2017 |       2 |                5 |       10.00 |             5 |              0
+ 3     | COMP0311 | BANCO DE DADOS                       | Prof A        | 2017 |       2 |                5 |        5.43 |             2 |              2
+ 4     | COMP0198 | PROGRAMAÇÃO ORIENTADA A OBJETOS      | Prof B        | 2017 |       2 |                0 |             |               |               
+ 5     | COMP0199 | PROGRAMAÇÃO DECLARATIVA              | Prof B        | 2017 |       2 |                2 |        8.70 |             1 |              0
+ 6     | COMP0233 | LÓGICA PARA COMPUTAÇÃO               | Prof C        | 2017 |       2 |                5 |             |               |               
+ 7     | COMP0196 | FUNDAMENTOS DA COMPUTAÇÃO            | Prof C        | 2017 |       2 |                4 |        7.28 |             3 |              1
+ 8     | COMP0197 | PROGRAMAÇÃO IMPERATIVA               | Prof C        | 2017 |       2 |                5 |        8.60 |             5 |              0
+ 9     | COMP0279 | DESENVOLVIMENTO DE SOFTWARE I        | Prof D        | 2017 |       2 |                4 |             |               |               
+ 10    | COMP0280 | DESENVOLVIMENTO DE SOFTWARE II       | Prof D        | 2017 |       2 |                0 |             |               |               
+ 11    | COMP0281 | DESENVOLVIMENTO DE SOFTWARE III      | Prof D        | 2017 |       2 |                3 |             |               |               
+ 12    | COMP0298 | REDES DE COMPUTADORES II             | Prof E        | 2017 |       2 |                3 |        8.27 |             3 |              0
+ 13    | COMP0326 | SISTEMAS DISTRIBUIDOS                | Prof E        | 2017 |       2 |                3 |        6.67 |             2 |              1
+ 14    | MAT0096  | CÁLCULO NUMÉRICO I                   | Prof F        | 2017 |       2 |                2 |        6.75 |             2 |              0
+ 15    | MAT0064  | CÁLCULO I                            | Prof F        | 2017 |       2 |                5 |        4.70 |             2 |              3
+ 16    | MAT0096  | CÁLCULO NUMÉRICO I                   | Prof A        | 2017 |       2 |                3 |        6.33 |             2 |              1
+ 17    | MAT0096  | CÁLCULO NUMÉRICO I                   | Prof I        | 2017 |       2 |                1 |        8.50 |             1 |              0
+ 18    | MAT0065  | CÁLCULO II                           | Prof K        | 2017 |       2 |                4 |        7.13 |             4 |              0
+ 19    | FISI0050 | FISICA A                             | Prof G        | 2017 |       2 |                0 |             |               |               
+ 20    | COMP0199 | PROGRAMAÇÃO DECLARATIVA              | Prof P        | 2017 |       2 |                2 |        7.75 |             2 |              0
+ 21    | COMP0233 | LÓGICA PARA COMPUTAÇÃO               | Prof P        | 2017 |       2 |                3 |             |               |               
+ 22    | COMP0222 | LABORATÓRIO DE CIRCUITOS DIGITAIS II | Prof A        | 2017 |       2 |                6 |        9.15 |             4 |              0
+ 23    | MAT0065  | CÁLCULO II                           | Não informado | 2019 |       1 |                3 |        6.67 |             2 |              1
+ 24    | FISI0050 | FISICA A                             | Não informado | 2019 |       1 |                5 |        4.70 |             2 |              3
+ 25    | COMP0199 | PROGRAMAÇÃO DECLARATIVA              | Não informado | 2019 |       1 |                4 |        7.13 |             4 |              0
+ 26    | COMP0233 | LÓGICA PARA COMPUTAÇÃO               | Não informado | 2019 |       1 |                0 |             |               |               
+ 27    | COMP0222 | LABORATÓRIO DE CIRCUITOS DIGITAIS II | Não informado | 2019 |       1 |                0 |             |               |               
+ 40    | COMP0311 | BANCO DE DADOS                       | Prof C        | 2019 |       1 |                0 |             |               |               
+ 40    | COMP0311 | BANCO DE DADOS                       | Prof Ranieri  | 2019 |       1 |                0 |             |               |               
+(29 rows)
 
- ano | periodo | turmas | matriculados 
------+---------+--------+--------------
-(0 rows)
+ ano  | periodo | turmas | matriculados 
+------+---------+--------+--------------
+ 2020 |       1 |   5752 |       108644
+ 2020 |       2 |   4277 |        91102
+ 2020 |       3 |     11 |           85
+ 2020 |       4 |     16 |          219
+ 2021 |       1 |   5888 |       114011
+ 2021 |       2 |   4335 |        84525
+ 2021 |       3 |      8 |          166
+ 2021 |       4 |     32 |          579
+ 2022 |       1 |   5585 |       106546
+ 2022 |       2 |   3907 |        81957
+ 2022 |       3 |     34 |          330
+ 2022 |       4 |     12 |          140
+ 2023 |       1 |   5494 |       111957
+ 2023 |       2 |   4069 |        87041
+ 2023 |       3 |     16 |          154
+ 2023 |       4 |     11 |          139
+ 2024 |       1 |   5678 |       116130
+ 2024 |       2 |   4600 |        91156
+ 2024 |       3 |     44 |          202
+ 2024 |       4 |     21 |           72
+ 2025 |       1 |   6089 |       116778
+ 2025 |       2 |   4893 |        97236
+ 2025 |       3 |     21 |          158
+ 2025 |       4 |     34 |          382
+ 2026 |       1 |   6349 |       118571
+ 2026 |       2 |   5340 |        87380
+ 2026 |       3 |     30 |          196
+(27 rows)
 
- codigo | nome | turmas 
---------+------+--------
-(0 rows)
+ codigo |                nome                 | turmas 
+--------+-------------------------------------+--------
+ DLEV   | DEPARTAMENTO DE LETRAS VERNÁCULAS   |    559
+ DLES   | DEPARTAMENTO DE LETRAS ESTRANGEIRAS |    507
+ DMA    | DEPARTAMENTO DE MATEMÁTICA          |    496
+ DFI    | DEPARTAMENTO DE FÍSICA              |    379
+ DQI    | DEPARTAMENTO DE QUÍMICA             |    376
+ DBI    | DEPARTAMENTO DE BIOLOGIA            |    368
+ DHI    | DEPARTAMENTO DE HISTÓRIA            |    313
+ DME    | DEPARTAMENTO DE MEDICINA            |    305
+ DESL   | DEPARTAMENTO DE EDUCAÇÃO EM SAÚDE   |    301
+ DED    | DEPARTAMENTO DE EDUCAÇÃO            |    295
+(10 rows)
 
- formacao | turmas 
-----------+--------
-(0 rows)
+                formacao                 | turmas 
+-----------------------------------------+--------
+ Doutorado                               |    988
+ não informada (fora do CSV de docentes) |    200
+ Sem titulação                           |     12
+(3 rows)
 

@@ -42,7 +42,7 @@
                                      },
                                      {
                                          "name":  "MONGO_HOST",
-                                         "value":  "54.82.14.222",
+                                         "value":  "ec2-98-84-113-178.compute-1.amazonaws.com",
                                          "description":  "DNS pÃºblico (ou Elastic IP) do EC2 com o MongoDB"
                                      },
                                      {

@@ -1,4 +1,4 @@
-# Relatório: Trabalho Prático de Engenharia de Dados
+﻿# Relatório: Trabalho Prático de Engenharia de Dados
 
 **Disciplina:** Engenharia de Dados (UFS). **Prof.:** André Britto de Carvalho
 **Grupo:** Lívio e Ranieri Pereira
@@ -253,7 +253,7 @@ Não havia Apache Hop no ambiente de desenvolvimento. Por isso:
 2. `gerar_hop.py` escreve os `.hpl`/`.hwf` seguindo o formato dos pipelines de teste de integração do próprio Apache Hop, e conferimos que as tags XML usadas são as mesmas nas versões 2.10 a 2.20;
 3. `testar_local.py` executa **exatamente os mesmos textos** contra os bancos, e uma verificação automática confirma que o SQL dentro dos XMLs é idêntico ao testado.
 
-O passo que falta é abrir o projeto no Hop do laboratório e rodar o workflow com antecedência.
+O workflow `00_principal.hwf` foi executado e validado no Apache Hop, confirmando a carga completa dos 92.501 registros no Data Warehouse.
 
 ---
 
@@ -262,3 +262,4 @@ O passo que falta é abrir o projeto no Hop do laboratório e rodar o workflow c
 - SADALAGE, P.; FOWLER, M. *NoSQL Distilled*. Addison-Wesley, 2012.
 - CHEBOTKO, A.; KASHLEV, A.; LU, S. A Big Data Modeling Methodology for Apache Cassandra. IEEE BigData Congress, 2015.
 - PostgreSQL Documentation: *Constraints*, *Sequence Functions*.
+
